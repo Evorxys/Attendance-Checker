@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Attendance System</title>
+     <link rel="manifest" href="/static/manifest.json">
+     <link rel="stylesheet" href="/static/css/style.css">
+     <meta name="theme-color" content="#2563eb">
+</head>
+ <body>
+     <div class="container">
+         <header>
+             <h1>📋 Attendance & Certificate System</h1>
+         </header>
+         
+         <div class="card">
+             <h2>Create New Program</h2>
+             <form id="programForm">
+                 <input type="text" id="programName" placeholder="Program Name" required>
+                 <input type="date" id="programDate" required>
+                 <button type="submit">Create Program</button>
+             </form>
+         </div>
+ 
+         <div class="card">
+             <h2>Programs</h2>
+             <div id="programList"></div>
+         </div>
+     </div>
+ 
+     <script src="/static/js/app.js"></script>
+ </body>
+ </html>
